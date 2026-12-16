@@ -1,24 +1,24 @@
-# 05 · Kredi Geri Ödeme Riski Tahmini
+# Kredi Geri Ödeme Riski Tahmini
 
-Bu çalışmada müşterilerin kredi geri ödeme riskini tahmin eden bir sınıflandırma modeli geliştirdim. Veri setinin büyüklüğü nedeniyle açıklayıcı analiz, eksik değer işleme, kategorik kodlama ve model karşılaştırması notebookun ana bölümlerini oluşturuyor.
+Müşterilerin kredi geri ödeme riskini tahmin eden bir sınıflandırma projesi. Keşifsel analiz, eksik değer işleme, kategorik kodlama, model karşılaştırması ve öznitelik önemi analizi aynı notebook içinde uçtan uca ele alınır.
 
-## Öne çıkan sonuçlar
+## Öne Çıkan Sonuçlar
 
-- `RandomForestClassifier` yaklaşık `%84,6` doğrulukla test edilen modeller arasında ilk sırada. Gradient Boosting `%76,3`, Decision Tree `%76,2` ve Logistic Regression `%73,2` seviyesinde kalıyor.
-- Modelin en çok kullandığı beş değişken `Credit Score`, `Current Loan Amount`, `Credit Usage`, `Monthly Debt` ve `Maximum Open Credit` olarak öne çıkıyor.
-- Notebook, kredi tutarı ve borç göstergelerinin geri ödeme riski üzerindeki etkisini hem sayısal özetlerle hem de model yorumlarıyla birlikte ele alıyor.
+- `RandomForestClassifier` yaklaşık `%84,6` doğrulukla test edilen modeller arasında ilk sırada yer alır. Gradient Boosting `%76,3`, Decision Tree `%76,2` ve Logistic Regression `%73,2` seviyesindedir.
+- Modelin en çok kullandığı beş değişken `Credit Score`, `Current Loan Amount`, `Credit Usage`, `Monthly Debt` ve `Maximum Open Credit` olarak öne çıkar.
+- Notebook, kredi tutarı ve borç göstergelerinin geri ödeme riski üzerindeki etkisini sayısal özetler ve model yorumlarıyla birlikte inceler.
 
 ## Dosyalar
 
 | Dosya | Açıklama |
 | --- | --- |
-| [Loan Prediction.ipynb](Loan%20Prediction.ipynb) | Keşifsel analiz, veri ön işleme, model eğitimi ve öznitelik önemi karşılaştırması |
+| [kredi-riski-tahmini.ipynb](kredi-riski-tahmini.ipynb) | Keşifsel analiz, veri ön işleme, model eğitimi ve öznitelik önemi karşılaştırması |
 
-## Veri seti
+## Veri Seti
 
-Notebook `LoansTrainingSet.csv` dosyasını bekliyor. Yaklaşık 46 MB büyüklüğündeki veri seti ve orijinal ödevle gelen veri sözlüğü depoya eklenmedi. Notebooku yeniden çalıştırmak için `LoansTrainingSet.csv` dosyasını depo köküne yerleştirin. Kayıtlı hücre çıktıları GitHub üzerinden veri indirmeden de incelenebilir.
+Notebook `LoansTrainingSet.csv` dosyasını depo kökünde bekler. Yaklaşık 46 MB büyüklüğündeki veri seti depoya eklenmedi. Kayıtlı hücre çıktıları veri indirmeden de incelenebilir.
 
-## Çalıştırma
+## Kurulum ve Çalıştırma
 
 ```powershell
 python -m pip install pandas numpy scikit-learn matplotlib seaborn jupyter
